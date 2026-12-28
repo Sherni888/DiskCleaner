@@ -1,0 +1,25 @@
+DiskCleaner — Copyright (C) 2026 Sherni
+
+LICENSE NOTICE (GNU GPLv3 — GPL-3.0-only)
+-----------------------------------------
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, version 3 of the License only.
+
+In practical terms:
+- You may inspect, audit, use, and fork this code under GPL-3.0-only.
+- If you distribute modified versions or binaries incorporating this code,
+  you MUST license the entire derived work under GPL-3.0-only, publish the
+  complete corresponding source code, and preserve this copyright notice.
+- Closed-source or proprietary redistribution of this code is prohibited.
+
+BRAND & ARTWORK NOTICE
+----------------------
+The name "DiskCleaner", its official release distribution identity, and the
+bespoke icon artwork located in `src-tauri/icons/app-icon.svg` and
+`public/favicon.svg` represent the original upstream project maintained by
+Sherni.
+
+If you distribute a modified version or fork, please change the application
+name and icon clearly so users are not misled into believing an unofficial
+build is affiliated with or endorsed by the original author.

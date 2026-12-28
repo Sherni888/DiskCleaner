@@ -1,0 +1,29 @@
+name: Feature Request / Предложить идею
+description: Suggest a new safe cache category, UI improvement, or feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - "New cleanup category"
+        - "Large-folder analyzer"
+        - "Apps manager"
+        - "UI / Localization"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What problem does this solve? For new cache categories, include exact safe folder path patterns (never user documents/saves/login sessions).
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety notes
+      description: Could cleaning this break login sessions, saves, or running apps?
